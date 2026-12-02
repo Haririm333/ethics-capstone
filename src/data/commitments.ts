@@ -1,0 +1,58 @@
+import type { CommitmentItem } from './types';
+
+export const DEFAULT_COMMITMENTS: CommitmentItem[] = [
+  {
+    id: 1,
+    title: 'Safe by design',
+    meaning: 'Apply green-chemistry principles from the first design stage.',
+    status: 'Not started',
+    owner: '',
+    nextAction: '',
+    notes: '',
+  },
+  {
+    id: 2,
+    title: 'Open data',
+    meaning: 'Publish chemical, emission and waste information.',
+    status: 'Not started',
+    owner: '',
+    nextAction: '',
+    notes: '',
+  },
+  {
+    id: 3,
+    title: 'Education',
+    meaning: 'Embed ethics and chemical risk training in curricula and workplaces.',
+    status: 'Not started',
+    owner: '',
+    nextAction: '',
+    notes: '',
+  },
+  {
+    id: 4,
+    title: 'Protection',
+    meaning: 'Support engineers who report safety or pollution concerns.',
+    status: 'Not started',
+    owner: '',
+    nextAction: '',
+    notes: '',
+  },
+  {
+    id: 5,
+    title: 'Alignment',
+    meaning: 'Follow ISP-CWP evidence and the Global Framework on Chemicals.',
+    status: 'Not started',
+    owner: '',
+    nextAction: '',
+    notes: '',
+  },
+  {
+    id: 6,
+    title: 'Inclusion',
+    meaning: 'Back capacity building in every country.',
+    status: 'Not started',
+    owner: '',
+    nextAction: '',
+    notes: '',
+  },
+];

@@ -1,0 +1,35 @@
+:root {
+  /* Palette - strictly light, warm paper bulletin */
+  --bg-page: #f6f4ef;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f0ede6;
+  --border-hairline: #d9d5cc;
+  --border-strong: #b8b2a6;
+
+  --ink: #1f2933;
+  --ink-muted: #4a5562;
+  --ink-faint: #5c6773;
+
+  --accent: #3f5b73;
+  --accent-soft: #eef2f5;
+
+  /* Secondary muted clay tone - warning / off-track markers only */
+  --clay: #a66a4f;
+  --clay-ink: #7b4630;
+  --clay-bg: #faf5f2;
+
+  /* Typography */
+  --font-serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --font-sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* 8px spacing scale */
+  --sp-1: 8px;
+  --sp-2: 16px;
+  --sp-3: 24px;
+  --sp-4: 32px;
+  --sp-5: 40px;
+  --sp-6: 48px;
+
+  --radius: 2px;
+  --max-width: 1200px;
+}
